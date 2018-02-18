@@ -26,7 +26,7 @@ Once you have all the dependencies met, it's time to start the bot to make sure 
 Serving x users, in x servers.` If there were any errors, make sure you ran `npm i` and have the latest version of the source. You can pull the latest source at any time by running `git pull` in the terminal.
 
 # Running in the background
-If you're deplpying the bot to something like a server, you'll likely want it to run in the backgroud. You can achieve this with modules like `pm2` (`npm i -g pm2`) or `forever` (`npm i -g forever`).
+If you're deploying the bot to something like a server, you'll likely want it to run in the backgroud. You can achieve this with modules like `pm2` (`npm i -g pm2`) or `forever` (`npm i -g forever`).
 
 For the sake of not writing a pm2 usage guide, you can use `pm2 start 007Bot.js` to start the bot, and `pm2 stop 007Bot.js` to stop it.
 
